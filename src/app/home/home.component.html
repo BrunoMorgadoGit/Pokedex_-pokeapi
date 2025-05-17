@@ -1,0 +1,13 @@
+<div class="container card-container d-flex flex-wrap justify-content-center mt-4">
+  <div *ngFor="let pokemon of visiblePokemons" class="card text-white m-2 pokemon-card" [ngClass]="pokemon.types[0]">
+    <img class="card-img-top" [src]="getPokemonImageUrl(pokemon.id)" [alt]="pokemon.name">
+    <div class="card-body text-center">
+      <h5 class="card-title text-capitalize">{{ pokemon.name }}</h5>
+      <p class="card-text">Tipo: {{ pokemon.types.join(', ') }}</p>
+    </div>
+  </div>
+</div>
+
+<div class="text-center mt-4 mb-3" *ngIf="visibleCount < listaPokemons.length">
+  <button (click)="loadMore()" class="btn btn-primary mt-3">Carregar mais</button>
+</div>

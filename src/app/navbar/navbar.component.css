@@ -1,0 +1,9 @@
+.pokedex {
+    margin-left: 8rem;
+    display: flex;
+    justify-content: center;
+}
+
+.poke {
+    margin-right: 8rem;
+}

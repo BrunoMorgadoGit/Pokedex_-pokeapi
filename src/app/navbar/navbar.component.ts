@@ -1,5 +1,6 @@
-import { Component, EventEmitter, Output } from '@angular/core';
+import { Component } from '@angular/core';
 import { FormsModule } from '@angular/forms';
+import { PokeApiService } from '../../service.service';
 
 @Component({
   selector: 'app-navbar',
@@ -11,9 +12,9 @@ import { FormsModule } from '@angular/forms';
 export class NavbarComponent {
   searchTerm = '';
 
-  @Output() searchEvent = new EventEmitter<string>();
+  constructor(private pokeApiService: PokeApiService) {}
 
   onSearch() {
-    this.searchEvent.emit(this.searchTerm);
+    this.pokeApiService.setSearchTerm(this.searchTerm);
   }
 }

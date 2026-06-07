@@ -1,114 +1,142 @@
-.fire {
-  background-color: #f08030;
-}
-
-.water {
-  background-color: #6890f0;
-}
-
-.grass {
-  background-color: #78c850;
-}
-
-.bug{
-    background-color:#A8B820;
-}
-
-.normal {
-    background-color: #A8A878;
-}
-
-.flying {
-    background-color: #A890F0;	
-}
-
-.electric {
-    background-color: #F8D030;
-}
-
-.ice {
-    background-color: #98D8D8;
-}
-
-.fighting {
-    background-color: #C03028;
-}
-
-.poison {
-    background-color: #A040A0	;
-}
-
-.ground {
-    background-color: #E0C068;
-}
-
-.psychic {
-    background-color: #F85888;
-}
-
-.rock {
-    background-color: #B8A038;
-}
-
-.ghost {
-    background-color: #705898	;
-}
-
-.dragon {
-    background-color: #7038F8;
-}
-
-.fairy{
-    background-color: #EE99AC;
-}
-
+/* ========== POKEMON CARD - Design Bruno Morgado ========== */
 
 .pokemon-card {
-  width: 400px;
-  height: 200px;
+  width: 180px;
+  background: #fff;
+  border-radius: 12px;
+  margin: 10px;
+  padding: 15px 10px 12px;
   display: flex;
-  flex-direction: row;
-  justify-content: center;
+  flex-direction: column;
   align-items: center;
   text-align: center;
-  border-radius: 10px;
-  overflow: hidden;
-  transition: transform 0.3s ease;
+  position: relative;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #ccc;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .pokemon-card:hover {
-  box-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
-  border: 2px solid white;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
 }
 
+/* ========== POKEMON ID NUMBER ========== */
+.pokemon-id {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #bbb;
+  letter-spacing: 1px;
+}
 
+/* ========== POKEMON IMAGE ========== */
 .card-img-top {
-  height: 120px;
+  height: 100px;
+  width: 100px;
   object-fit: contain;
-  padding: 10px;
+  margin-bottom: 8px;
+  transition: transform 0.3s ease;
 }
 
+.pokemon-card:hover .card-img-top {
+  transform: scale(1.12);
+}
+
+/* ========== CARD BODY ========== */
 .card-body {
-  flex-grow: 1;
-  padding: 10px;
-  text-align: center;
+  width: 100%;
+  padding: 0;
+}
+
+.card-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+/* ========== TYPE BADGES ========== */
+.type-badges {
   display: flex;
-  flex-direction: column;
+  gap: 4px;
   justify-content: center;
+  flex-wrap: wrap;
 }
 
-.botao{
-    margin-left: 43rem;
+.type-badge {
+  font-size: 0.65rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background-color: #999;
 }
 
+/* ========== BORDER COLORS BY TYPE ========== */
+.fire { border-left-color: #f08030; }
+.water { border-left-color: #6890f0; }
+.grass { border-left-color: #78c850; }
+.bug { border-left-color: #A8B820; }
+.normal { border-left-color: #A8A878; }
+.flying { border-left-color: #A890F0; }
+.electric { border-left-color: #F8D030; }
+.ice { border-left-color: #98D8D8; }
+.fighting { border-left-color: #C03028; }
+.poison { border-left-color: #A040A0; }
+.ground { border-left-color: #E0C068; }
+.psychic { border-left-color: #F85888; }
+.rock { border-left-color: #B8A038; }
+.ghost { border-left-color: #705898; }
+.dragon { border-left-color: #7038F8; }
+.fairy { border-left-color: #EE99AC; }
+
+/* ========== BADGE COLORS BY TYPE ========== */
+.badge-fire { background-color: #f08030; }
+.badge-water { background-color: #6890f0; }
+.badge-grass { background-color: #78c850; }
+.badge-bug { background-color: #A8B820; }
+.badge-normal { background-color: #A8A878; }
+.badge-flying { background-color: #A890F0; }
+.badge-electric { background-color: #F8D030; }
+.badge-ice { background-color: #98D8D8; }
+.badge-fighting { background-color: #C03028; }
+.badge-poison { background-color: #A040A0; }
+.badge-ground { background-color: #E0C068; }
+.badge-psychic { background-color: #F85888; }
+.badge-rock { background-color: #B8A038; }
+.badge-ghost { background-color: #705898; }
+.badge-dragon { background-color: #7038F8; }
+.badge-fairy { background-color: #EE99AC; }
+
+/* ========== LOAD MORE BUTTON ========== */
+.btn-carregar {
+  background-color: #7f0000dc;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 24px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.btn-carregar:hover {
+  background-color: #a00;
+  color: #fff;
+}
+
+/* ========== HOVER FOCUS EFFECT ========== */
 .card-container:hover .pokemon-card {
-  transform: scale(0.95);
-  filter: brightness(0.8);
-  transition: transform 0.3s, filter 0.3s;
+  opacity: 0.6;
+  transition: opacity 0.3s;
 }
 
 .card-container .pokemon-card:hover {
-  transform: scale(1.10);
-  filter: brightness(1.1);
+  opacity: 1;
+  transform: translateY(-5px) scale(1.02);
   z-index: 1;
 }
